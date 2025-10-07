@@ -1,0 +1,17 @@
+local Pet = {}
+
+local TEMPLATE = {
+	Name = "Cat";
+	Age = 1;
+	Type = "Animal"
+}
+
+Pet.__index = TEMPLATE
+
+function Pet.new(t)
+	local self = setmetatable(t)
+
+	return self
+end
+
+return Pet
